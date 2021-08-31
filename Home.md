@@ -1,4 +1,4 @@
-# Enviroment
+# Python enviroment
 python 3.7+
 # Requirements
 * PyQt5 for GUI
