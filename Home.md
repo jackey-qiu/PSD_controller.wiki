@@ -22,13 +22,20 @@ A new dialog widget will pop up (see above), open the config file (by default se
 ![setting table](https://github.com/jackey-qiu/PSD_controller/blob/master/doc/imgs/setting_table.PNG)
 You just need to change the last two columns of first two rows (the name of electroyltes and the amount). To take effect of the change made, click ApplySettings button. You can save the settings for future use by clicking the SaveSettings button.
 5. Fill one syringe to move on (click the third icon in the tool bar), give the index of the syringe (choose either 1 or 2). Hit OK to fill the specify syringe.
+
 6. Fill dead volume of tubings by cliking the fourth icon in the tool bar. In the dialog, specify the syringe index for the operation of this step, the amount of solution to the waste (done at first), the amount of solution to cell (done afterwards) and repeated times and the associated speed according to your needs.
+
 7. Initialize the exchange by clicking the fifth icon in the tool bar. In the advance exchange mode, the S1 and S2 will be filled while the other two will be drained. In the simple exchange mode, one syringe (S1 or S2) will be filled while another one syringe will be drained (S3 or S4). Read below to learn the difference between simple exchange mode and advance exchange mode. 
+
 8. Change the exchange volume, exchange rate, refilling rate, prepressure volume, prepressure rate, leftover volume accordingly. 
+
 9. Now you are ready to exchange electrolyte. Simply click the exchange button (droplet with a curved arrow) either in the tool bar or in the GUI widget frame at middle. During exchange, the logic flow chart goes like this:
 ![logic map](https://github.com/jackey-qiu/PSD_controller/blob/debug/doc/PSD%20cheatsheet%201.png)
+
 10. During exchange, you can adjust the size of droplet. This feature is designed specially for hanging miniscus cell. To puff the miniscus, press the large droplet icon. To shrink the miniscus, press the small droplet icon. In the process of adjustment, the rates of the pushing syringe and pull syringe will be adjusted in a way that the pushing syringe will move faster (for puffing miniscus) or slower (for shrinking miniscus) that the pulling syringe. In the process, the main GUI frame will be frozen. After the adjustment, the GUI frame will come back to live. The main idea is that the exchange is still going on during the miniscus size adjustment.
+
 11. If you want to stop the exchange, just click the STOP button or Ctr+C shortcut key. You can resume the exchange after you stop it by clicking the exchange button again.
+
 12. If there is some camera device connecting to your computer, you can direct the live stream of camera frames to the main GUI frame. Just click the 'start cam' button. The camera index is counted from 0. For example, if there are two cameras, the indexes are 0 and 1, respectively. Pick the right index for the camera view. In here, you can also catch the camera frame to be stored in the local computer.
 
 **NOTE**: each syringe can be operated seperately from the WorkStation tabWidget. Change the valve channel, speed and amount. Click Pick. button to pull the syringe and Disp. button to push the syringe. 
