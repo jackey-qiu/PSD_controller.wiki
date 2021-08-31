@@ -6,7 +6,7 @@ python 3.7+
 * opencv-python for live camera stream
 * qdarkstyle for GUI widget decoration
 * psdrive for driving Hamilton device 
-> psdrive package, developped by Timo Fuch, is not open to public yet! If you need one copy, you will have to make a request to prof. Olaf Magnussen (magnussen@email.uni-kiel.de) first to get permission.
+> psdrive package, developped by Timo Fuch, is not open to public yet! If you need one copy, you will have to make a request to prof. Olaf Magnussen (magnussen@email.uni-kiel.de) first to get permission to use it.
 # Motivation
 PSD_controller is developped to achieve continual electrolyte exchange during electrochemical measurments through driving two pairs of Hamilton syringe pumps in an automatic way. In the advance exchange mode, two pairs of syringes will alternate to allow continual electrolyte exchange. During measurment, one set (setA) of syringe pair is connected to the EC cell for exchange, while the other one (setB) will get itself ready for next cycle of exchange with one syringe being completly filled and the other one being empty. When the exchangable electrolyte in setA is used up, the valves will switch accordingly to start exchange with setB. While setB is in charge of the exchange, setA will refill/empty the associated syringe and wait for the completion of setB. This (setA <--> setB) will go on and on until electrolyte solution in the reservior bottle is used up.
 # Step-by-step operation guide
