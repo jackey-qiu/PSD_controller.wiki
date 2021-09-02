@@ -33,7 +33,7 @@ You just need to change the last two columns of first two rows (the name of elec
 
 8. Change the exchange volume, exchange rate, refilling rate, prepressure volume, prepressure rate, leftover volume accordingly. 
 
-9. Now you are ready to exchange electrolyte. Simply click the exchange button (droplet with a curved arrow) either in the tool bar or in the GUI widget frame at middle. During exchange, the logic flow chart goes like this:
+9. Now you are ready to exchange electrolyte. Simply click the exchange button (droplet with a curved arrow) either in the tool bar or in the GUI widget frame at middle. During exchange, the underlying logic goes like this:
 ![logic map](https://github.com/jackey-qiu/PSD_controller/blob/debug/doc/PSD%20cheatsheet%201.png)
 
 10. During exchange, you can adjust the size of droplet. This feature is designed specially for hanging miniscus cell. To puff the miniscus, press the large droplet icon. To shrink the miniscus, press the small droplet icon. In the process of adjustment, the rates of the pushing syringe and pull syringe will be adjusted in a way that the pushing syringe will move faster (for puffing miniscus) or slower (for shrinking miniscus) that the pulling syringe.  The main idea is that the exchange is still going on during the miniscus size adjustment.
