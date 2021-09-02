@@ -17,6 +17,7 @@ PSD_controller is developped to achieve continual electrolyte exchange during el
 
 3. Then you should load the pump server configuration file by clicking the icon (second from left) in the tool bar. 
 ![init](https://github.com/jackey-qiu/PSD_controller/blob/master/doc/imgs/init.PNG)
+
 A new dialog widget will pop up (see above), open the config file (by default search *yml files in PSD_controller/config_files). Here you need to change only one thing, the serialport, which can be found in device manager. Once done, click update. Now click the button 'Generate Server CMD'. copy that command to a new terminal and hit enter. Here you start the pump server in the background. This is done only once at the beginning. After the server is successfully launched, click 'load' button to find all devices. From the server terminal, you should see all devices are found. Any error message showing there mean something is wrong. After all devices are found, you can click the InitAll button underneath to initialize all devices (4 T vales + 4 syringe pumps + one MVP vale pump). Close the dialog and go back the the main GUI frame.
 
 4. For better description, let us name the syringes as S1, S2, S3 and S4 from left to right on the main GUI frame. By default, S1 and S2 syringes are connect to its reservoir bottle with 250 mL electrolyte solution. If this is not the case, you can change it accordingly in the SettingsTable tab widget as shown below. 
