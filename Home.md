@@ -52,7 +52,7 @@ You just need to change the last two columns of first two rows (the name of elec
 
 **terminologies**: Prepressure volume is the volume of electrolyte to dispense to waste before exchange. The purpose for that is to remove possible air column existing in the top part of syringe. Leftover vol is the amount of electrolyte to be remained in the syringe before switching status. For example, if the leftover vol is 1000 uL, the pushing syringe for exchange will stop when the rest of the electrolyte volume in the syringe is 1000 uL. The purpose of this is also to avoid pushing bubbles sticking to the plunger to cell. 
 
-**Advance topic**: this is an advanced procedure for registering pump server in a running tango-control system
+**Advance topic**: this is an advanced topic for registering pump server in a running tango-control system 
 1. Copy the PumpServer.exe to the specified DeviceServers/bin folder in tango-control system (tango keep checking this folder for new exe or bat files to be treated as Tango device server files). The PumpServer.exe file can be found in PYTHON FOLDER\Scripts after you install the package using pip.
 2. open Jive from Astor
 3. In Jive, go to Edit then click 'Create Server', just fill in the blank fields
