@@ -16,7 +16,7 @@ Two possible ways you can make the connection.
 # Step-by-step operation guide
 1. Download PSD_controller to your local computer, and also request the psdrive package from Prof. Magnussen and install it (run `python setup.py install`)
 
-2. In a terminal, cd to PSD_controller folder, and find the main script file psd_app.py. Run the command in the terminal: `python psd_app.py`. After that you should see the main GUI widget pop up like this.
+2. In a terminal, cd to PSD_controller folder, and find the main script file psd_app.py. Run the command in the terminal: `python psd_app.py` (`python psd_app.py -o demo`will launch the app in a demonstration mode, which doesn't require to connect to the pump. This is for education purpose.). After that you should see the main GUI widget pop up like this.
 ![main_gui](https://github.com/jackey-qiu/PSD_controller/blob/master/doc/imgs/main_gui_at_starting.PNG)
 
 3. Then you should load the pump server configuration file by clicking the icon (second from left) in the tool bar. 
